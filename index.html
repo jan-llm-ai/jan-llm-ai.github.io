@@ -1,0 +1,976 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Jan LLM AI Download | Open-Source Offline ChatGPT Alternative</title>
+
+<meta name="description" content="Download Jan for Windows, macOS, and Linux. Run LLMs locally with full privacy. Open-source ChatGPT alternative with built-in model hub, offline chat, and local API server.">
+
+<meta name="keywords" content="Jan LLM, Jan AI, Jan Download, Offline ChatGPT, Local LLM App, Open Source AI, Jan Windows, Jan macOS, Jan Linux, Run LLM Locally">
+
+<meta name="robots" content="index, follow">
+<meta name="author" content="Jan LLM AI">
+<meta name="theme-color" content="#0a0a14">
+<meta name="google-site-verification" content="X6CEKOWnezZ3pGUCFxZOVlL3Tksyxm17T8btWMQK3fQ" />
+
+<link rel="canonical" href="https://jan-llm-ai.github.io/">
+
+<!-- Open Graph -->
+<meta property="og:type" content="website">
+<meta property="og:title" content="Jan LLM AI Download">
+<meta property="og:description" content="Open-source, offline ChatGPT alternative. Run models locally with full privacy.">
+<meta property="og:url" content="https://jan-llm-ai.github.io/">
+<meta property="og:image" content="https://jan-llm-ai.github.io/preview.jpg">
+
+<!-- Twitter -->
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Jan LLM AI Download">
+<meta name="twitter:description" content="Local AI workspace for Windows, macOS, and Linux.">
+<meta name="twitter:image" content="https://jan-llm-ai.github.io/preview.jpg">
+
+<!-- Schema -->
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"SoftwareApplication",
+  "name":"Jan",
+  "applicationCategory":"ProductivityApplication",
+  "operatingSystem":"Windows 10, Windows 11, macOS, Linux",
+  "description":"Jan is a free, open-source desktop application that lets you run large language models locally with full privacy and offline support.",
+  "offers":{
+    "@type":"Offer",
+    "price":"0",
+    "priceCurrency":"USD"
+  },
+  "url":"https://jan-llm-ai.github.io/"
+}
+</script>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  scroll-behavior:smooth;
+}
+
+body{
+  font-family:'Inter',sans-serif;
+  background:#0a0a14;
+  color:#ffffff;
+  overflow-x:hidden;
+  line-height:1.8;
+}
+
+body::before{
+  content:'';
+  position:fixed;
+  width:700px;
+  height:700px;
+  background:radial-gradient(circle,#818cf835,transparent 70%);
+  top:-250px;
+  left:-250px;
+  z-index:-1;
+}
+
+body::after{
+  content:'';
+  position:fixed;
+  width:700px;
+  height:700px;
+  background:radial-gradient(circle,#a855f735,transparent 70%);
+  bottom:-250px;
+  right:-250px;
+  z-index:-1;
+}
+
+.container{
+  width:90%;
+  max-width:1200px;
+  margin:auto;
+}
+
+header{
+  position:sticky;
+  top:0;
+  z-index:999;
+  backdrop-filter:blur(18px);
+  background:rgba(10,10,20,.8);
+  border-bottom:1px solid rgba(129,140,248,.15);
+}
+
+nav{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  padding:18px 0;
+}
+
+.logo{
+  font-size:1.8rem;
+  font-weight:900;
+  background:linear-gradient(to right,#a5b4fc,#c084fc);
+  -webkit-background-clip:text;
+  -webkit-text-fill-color:transparent;
+}
+
+.nav-links{
+  display:flex;
+  align-items:center;
+  gap:28px;
+}
+
+.nav-links a{
+  text-decoration:none;
+  color:#c7d2fe;
+  font-weight:500;
+  transition:.3s;
+}
+
+.nav-links a:hover{
+  color:#ffffff;
+}
+
+.download-btn{
+  background:linear-gradient(135deg,#4f46e5,#9333ea);
+  padding:14px 24px;
+  border-radius:14px;
+  color:#fff !important;
+  font-weight:700;
+  box-shadow:0 10px 30px rgba(79,70,229,.35);
+}
+
+.hero{
+  min-height:95vh;
+  display:flex;
+  align-items:center;
+  text-align:center;
+  padding:100px 0;
+}
+
+.hero h1{
+  font-size:4.8rem;
+  line-height:1.05;
+  margin-bottom:25px;
+  font-weight:900;
+}
+
+.gradient{
+  background:linear-gradient(to right,#a5b4fc,#c084fc);
+  -webkit-background-clip:text;
+  -webkit-text-fill-color:transparent;
+}
+
+.hero p{
+  max-width:950px;
+  margin:auto;
+  color:#cbd5e1;
+  font-size:1.15rem;
+}
+
+.hero-buttons{
+  margin-top:40px;
+  display:flex;
+  gap:18px;
+  justify-content:center;
+  flex-wrap:wrap;
+}
+
+.btn{
+  padding:18px 32px;
+  border-radius:18px;
+  text-decoration:none;
+  font-weight:800;
+  transition:.3s;
+}
+
+.primary{
+  background:linear-gradient(135deg,#4f46e5,#9333ea);
+  color:#fff;
+  box-shadow:0 20px 40px rgba(79,70,229,.35);
+}
+
+.secondary{
+  background:rgba(255,255,255,.05);
+  border:1px solid rgba(255,255,255,.08);
+  color:#fff;
+}
+
+.btn:hover{
+  transform:translateY(-4px);
+}
+
+.stats{
+  margin-top:70px;
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+  gap:20px;
+}
+
+.stat-card{
+  background:rgba(255,255,255,.04);
+  border:1px solid rgba(129,140,248,.15);
+  border-radius:24px;
+  padding:35px;
+  backdrop-filter:blur(12px);
+  transition:.3s;
+}
+
+.stat-card:hover{
+  transform:translateY(-5px);
+  border-color:#818cf8;
+}
+
+.stat-card h3{
+  font-size:2rem;
+  margin-bottom:10px;
+  background:linear-gradient(to right,#a5b4fc,#c084fc);
+  -webkit-background-clip:text;
+  -webkit-text-fill-color:transparent;
+}
+
+.stat-card p{
+  color:#94a3b8;
+  font-size:0.9rem;
+}
+
+section{
+  padding:100px 0;
+}
+
+.section-title{
+  text-align:center;
+  font-size:2.8rem;
+  margin-bottom:20px;
+  font-weight:900;
+}
+
+.section-sub{
+  text-align:center;
+  color:#cbd5e1;
+  max-width:900px;
+  margin:auto auto 60px;
+}
+
+.grid{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+  gap:24px;
+}
+
+.feature{
+  background:rgba(255,255,255,.04);
+  border:1px solid rgba(129,140,248,.15);
+  border-radius:24px;
+  padding:35px;
+  transition:.3s;
+}
+
+.feature:hover{
+  transform:translateY(-5px);
+  border-color:#c084fc;
+}
+
+.feature h3{
+  margin-bottom:18px;
+  font-size:1.35rem;
+  color:#c7d2fe;
+}
+
+.feature p{
+  color:#cbd5e1;
+}
+
+.steps{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+  gap:24px;
+}
+
+.step{
+  position:relative;
+  background:rgba(255,255,255,.04);
+  border:1px solid rgba(129,140,248,.15);
+  border-radius:24px;
+  padding:35px;
+}
+
+.step span{
+  position:absolute;
+  top:15px;
+  right:20px;
+  font-size:3rem;
+  font-weight:900;
+  color:rgba(129,140,248,.15);
+}
+
+.step h3{
+  margin-bottom:12px;
+  font-size:1.1rem;
+  color:#c7d2fe;
+}
+
+.step p{
+  color:#cbd5e1;
+  font-size:0.95rem;
+}
+
+.faq{
+  max-width:900px;
+  margin:auto;
+}
+
+.faq-item{
+  margin-bottom:18px;
+  border-radius:18px;
+  overflow:hidden;
+  background:rgba(255,255,255,.04);
+  border:1px solid rgba(129,140,248,.15);
+}
+
+.faq-question{
+  padding:24px;
+  cursor:pointer;
+  font-weight:700;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  color:#c7d2fe;
+}
+
+.faq-answer{
+  max-height:0;
+  overflow:hidden;
+  transition:.4s;
+  padding:0 24px;
+  color:#cbd5e1;
+}
+
+.faq-item.active .faq-answer{
+  max-height:300px;
+  padding:0 24px 24px;
+}
+
+footer{
+  padding:50px 0;
+  border-top:1px solid rgba(129,140,248,.15);
+  text-align:center;
+  color:#64748b;
+}
+
+.sticky-download{
+  position:fixed;
+  bottom:25px;
+  right:25px;
+  z-index:999;
+}
+
+.sticky-download a{
+  text-decoration:none;
+  color:#fff;
+  font-weight:800;
+  padding:18px 28px;
+  border-radius:18px;
+  background:linear-gradient(135deg,#4f46e5,#9333ea);
+  display:inline-block;
+  box-shadow:0 15px 40px rgba(79,70,229,.35);
+  animation:pulse 2s infinite;
+}
+
+@keyframes pulse{
+  0%{transform:scale(1);}
+  50%{transform:scale(1.05);}
+  100%{transform:scale(1);}
+}
+
+@media(max-width:768px){
+
+  .hero h1{
+    font-size:3rem;
+  }
+
+  .nav-links{
+    display:none;
+  }
+
+  .section-title{
+    font-size:2rem;
+  }
+
+}
+
+</style>
+
+</head>
+<body>
+
+<header>
+
+<div class="container">
+
+<nav>
+
+<div class="logo">
+Jan LLM
+</div>
+
+<div class="nav-links">
+
+<a href="#features">Features</a>
+<a href="#install">Install</a>
+<a href="#faq">FAQ</a>
+
+<a href="https://a777.lt/AWJwAp" class="download-btn">
+Download
+</a>
+
+</div>
+
+</nav>
+
+</div>
+
+</header>
+
+<section class="hero">
+
+<div class="container">
+
+<h1>
+Download <span class="gradient">Jan</span><br>
+For Local AI
+</h1>
+
+<p>
+Jan is a free and open-source desktop application that runs large language models entirely on your own computer. It works as an offline alternative to ChatGPT, keeping your conversations, documents, and data private because nothing is sent to a cloud server. Jan includes a built-in model hub for downloading GGUF models, supports Windows, macOS, and Linux, and exposes a local OpenAI-compatible API for developers who want to integrate local AI into their own tools. It is Apache 2.0 licensed and designed for users who want full ownership over their AI stack.
+</p>
+
+<div class="hero-buttons">
+
+<a href="https://a777.lt/AWJwAp" class="btn primary">
+Download Jan
+</a>
+
+<a href="#features" class="btn secondary">
+Explore Features
+</a>
+
+</div>
+
+<div class="stats">
+
+<div class="stat-card">
+<h3>Offline</h3>
+<p>100% Local Execution</p>
+</div>
+
+<div class="stat-card">
+<h3>Open Source</h3>
+<p>Apache 2.0 Licensed</p>
+</div>
+
+<div class="stat-card">
+<h3>Model Hub</h3>
+<p>GGUF Downloads Built-In</p>
+</div>
+
+<div class="stat-card">
+<h3>Cross-Platform</h3>
+<p>Windows, macOS, Linux</p>
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<section id="features">
+
+<div class="container">
+
+<h2 class="section-title">
+Jan Features
+</h2>
+
+<p class="section-sub">
+Jan is built around a simple promise: your AI should run on your hardware, under your control, without requiring an account or an internet connection after setup. Every feature follows from that principle.
+</p>
+
+<div class="grid">
+
+<div class="feature">
+
+<h3>100% Offline Operation</h3>
+
+<p>
+After you download Jan and your first model, you can run everything without an internet connection. Conversations, file analysis, and model inference all happen locally on your CPU or GPU. No account, no cloud dependency, no data leaving your machine.
+</p>
+
+</div>
+
+<div class="feature">
+
+<h3>Built-In Model Hub</h3>
+
+<p>
+Jan includes a curated model hub where you can browse and download GGUF models with one click. It shows real-time VRAM and RAM requirements before download, so you can pick a model that fits your hardware. You can also paste Hugging Face links to import custom models.
+</p>
+
+</div>
+
+<div class="feature">
+
+<h3>OpenAI-Compatible API Server</h3>
+
+<p>
+Jan runs a local API server on <code>localhost:1337</code> that is compatible with the OpenAI API format. This means you can connect other applications, scripts, or tools to your local models without modifying them. Developers can use Jan as a private backend for their own projects.
+</p>
+
+</div>
+
+<div class="feature">
+
+<h3>Hardware Acceleration</h3>
+
+<p>
+Jan supports GPU acceleration through NVIDIA CUDA, AMD ROCm, and Apple Metal. On systems without a compatible GPU, it falls back to CPU inference, which works well for smaller models. The app detects your hardware and recommends appropriate model sizes.
+</p>
+
+</div>
+
+<div class="feature">
+
+<h3>Cloud Model Integration</h3>
+
+<p>
+If you want to use frontier models alongside local ones, Jan can connect to OpenAI, Anthropic, Mistral, Groq, and other providers. This lets you use a single interface for both private local models and cloud APIs, without switching between apps.
+</p>
+
+</div>
+
+<div class="feature">
+
+<h3>Built-In Foundation Models</h3>
+
+<p>
+Jan ships with foundation models optimized for reasoning, agents, and deep research. These are ready to run on your computer out of the box. You can also download specialized models like Jan-Code-4B for coding tasks or Jan-Nano for research workflows.
+</p>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<section>
+
+<div class="container">
+
+<h2 class="section-title">
+What Is Jan?
+</h2>
+
+<p class="section-sub">
+Jan is not a web service or a cloud platform. It is a desktop application that runs on your computer, similar to how a video player or a text editor runs locally. The models are files on your disk, and the computation happens on your hardware.
+</p>
+
+<div class="grid">
+
+<div class="feature">
+
+<h3>Open-Source ChatGPT Alternative</h3>
+
+<p>
+Jan was created as a free, privacy-focused alternative to cloud-based AI assistants. It provides a familiar chat interface but runs the underlying model locally. The source code is publicly available on GitHub under the Apache 2.0 license, so anyone can inspect, modify, or contribute to it.
+</p>
+
+</div>
+
+<div class="feature">
+
+<h3>Built on llama.cpp</h3>
+
+<p>
+Under the hood, Jan uses llama.cpp and the GGUF model format. This means it can run quantized models efficiently on consumer hardware, including laptops without dedicated GPUs. Quantization reduces model size and memory usage while preserving most of the original quality.
+</p>
+
+</div>
+
+<div class="feature">
+
+<h3>System Requirements</h3>
+
+<p>
+Minimum: 8 GB RAM, a CPU from the last 5 years, and 5 GB+ free storage per model. Recommended: 16 GB RAM for 7B models, 32 GB for 13B models. A GPU is optional but significantly speeds up inference. Intel-based Macs are no longer supported since Jan v0.8.5; Apple Silicon is required for local models on macOS.
+</p>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<section id="install">
+
+<div class="container">
+
+<h2 class="section-title">
+How To Install Jan
+</h2>
+
+<p class="section-sub">
+Jan is available as a standard installer for Windows and macOS, and as an AppImage or .deb package for Linux. Installation is straightforward and does not require coding skills.
+</p>
+
+<div class="steps">
+
+<div class="step">
+
+<span>1</span>
+
+<h3>Download For Your Platform</h3>
+
+<p>
+Visit jan.ai and choose your operating system. Windows users get an .exe installer, macOS users get a .dmg (Apple Silicon only), and Linux users can choose between Flatpak, AppImage, or .deb.
+</p>
+
+</div>
+
+<div class="step">
+
+<span>2</span>
+
+<h3>Install & Launch</h3>
+
+<p>
+Run the installer and open Jan. No account is required. The app will guide you through a brief setup process and show you the model hub.
+</p>
+
+</div>
+
+<div class="step">
+
+<span>3</span>
+
+<h3>Download A Model</h3>
+
+<p>
+Open the Hub tab and browse the recommended models. Jan shows the VRAM and RAM requirements for each model. Start with a smaller 3B–7B model in Q4 quantization if you have 8–16 GB of RAM.
+</p>
+
+</div>
+
+<div class="step">
+
+<span>4</span>
+
+<h3>Start Chatting</h3>
+
+<p>
+Once the model finishes downloading, select it from the model selector and start a conversation. Everything runs locally. You can disconnect from the internet and continue using the model offline.
+</p>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<section>
+
+<div class="container">
+
+<h2 class="section-title">
+Why Users Choose Jan
+</h2>
+
+<p class="section-sub">
+Jan has become one of the most popular local AI desktop apps because it balances ease of use with genuine privacy and open-source principles.
+</p>
+
+<div class="grid">
+
+<div class="feature">
+
+<h3>No Cloud, No Account</h3>
+
+<p>
+You do not need to create an account, provide an email, or agree to cloud terms of service. Jan runs entirely on your machine. This appeals to users who want AI without surveillance or data collection.
+</p>
+
+</div>
+
+<div class="feature">
+
+<h3>Simple Model Management</h3>
+
+<p>
+Downloading and switching between models is handled through the built-in hub. Jan automatically manages context windows, memory allocation, and quantization selection. You do not need to understand the technical details to get started.
+</p>
+
+</div>
+
+<div class="feature">
+
+<h3>Active Open-Source Development</h3>
+
+<p>
+Jan receives regular updates with bug fixes, new features, and compatibility improvements. Recent releases added support for newer models, fixed GPU compatibility issues, and improved Linux stability. The project is built in public on GitHub.
+</p>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<section>
+
+<div class="container">
+
+<h2 class="section-title">
+Common Jan Considerations
+</h2>
+
+<div class="grid">
+
+<div class="feature">
+
+<h3>Performance Depends on Hardware</h3>
+
+<p>
+Local inference is slower than cloud APIs on equivalent models, especially without a dedicated GPU. A 7B model on CPU might generate 5–10 tokens per second, while the same model on a modern GPU can exceed 30 tokens per second. Jan works, but expectations should match your hardware.
+</p>
+
+</div>
+
+<div class="feature">
+
+<h3>Intel Mac Support Removed</h3>
+
+<p>
+Since Jan v0.8.5, the built-in engine runs on Apple Silicon only. Intel-based Macs no longer support local model inference in Jan. Apple Silicon Macs (M1, M2, M3, M4) are fully supported.
+</p>
+
+</div>
+
+<div class="feature">
+
+<h3>Model Quality Varies</h3>
+
+<p>
+Small models (3B–7B) are useful for basic tasks but cannot match frontier cloud models on complex reasoning or coding. For demanding work, consider connecting Jan to a cloud provider API alongside your local models.
+</p>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<section>
+
+<div class="container">
+
+<h2 class="section-title">
+Is Jan Safe?
+</h2>
+
+<p class="section-sub">
+Jan is open-source software that runs locally. It does not send your data to external servers by default, and its code is publicly auditable.
+</p>
+
+<div class="grid">
+
+<div class="feature">
+
+<h3>Open Source & Auditable</h3>
+
+<p>
+The full source code is available on GitHub under the Apache 2.0 license. Anyone can inspect what the application does, how it handles data, and whether it makes network requests. This transparency is a core part of the project's design.
+</p>
+
+</div>
+
+<div class="feature">
+
+<h3>Local Data Storage</h3>
+
+<p>
+Conversations, models, and settings are stored on your computer. Jan does not upload your chats or documents to a cloud service. When you use local models, inference happens entirely on your hardware.
+</p>
+
+</div>
+
+<div class="feature">
+
+<h3>Official Sources Only</h3>
+
+<p>
+Download Jan only from jan.ai or the official GitHub releases page. Third-party download sites or modified installers may contain unwanted software. The official download page provides installers for Windows, macOS, and Linux.
+</p>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<section id="faq">
+
+<div class="container">
+
+<h2 class="section-title">
+Frequently Asked Questions
+</h2>
+
+<div class="faq">
+
+<div class="faq-item">
+
+<div class="faq-question">
+Is Jan free?
+<span>+</span>
+</div>
+
+<div class="faq-answer">
+Yes. Jan is completely free and open-source under the Apache 2.0 license. There are no subscriptions, premium tiers, or paid features. You only pay for your own hardware and electricity.
+</div>
+
+</div>
+
+<div class="faq-item">
+
+<div class="faq-question">
+Does Jan work offline?
+<span>+</span>
+</div>
+
+<div class="faq-answer">
+Yes. After you download Jan and your first model, you can use it entirely offline. No internet connection is required for local inference. You only need the internet to download new models or connect to cloud providers.
+</div>
+
+</div>
+
+<div class="faq-item">
+
+<div class="faq-question">
+What are the system requirements?
+<span>+</span>
+</div>
+
+<div class="faq-answer">
+Minimum: 8 GB RAM, a modern CPU, and 5 GB+ free storage per model. Recommended: 16 GB RAM for 7B models, 32 GB for 13B models. A GPU (NVIDIA, AMD, or Apple Silicon) significantly improves speed but is not required. Intel Macs are not supported for local models.
+</div>
+
+</div>
+
+<div class="faq-item">
+
+<div class="faq-question">
+Can I use Jan with my own models?
+<span>+</span>
+</div>
+
+<div class="faq-answer">
+Yes. You can download models from the built-in hub or paste a Hugging Face link to import custom GGUF models. Jan supports the GGUF format, which is compatible with llama.cpp and many other local inference tools.
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<section>
+
+<div class="container">
+
+<h2 class="section-title">
+Disclaimer
+</h2>
+
+<div class="feature" style="max-width:1000px;margin:auto;">
+
+<p>
+Jan is an independent open-source project developed by the Jan team and contributors. This website is an informational resource and is not the official Jan website. For official downloads and documentation, visit jan.ai.
+</p>
+
+<br>
+
+<p>
+Jan is a local AI application, not a cloud service or a financial advisor. Nothing on this website constitutes professional advice. Model outputs may be inaccurate or incomplete. Always verify important information.
+</p>
+
+<br>
+
+<p>
+The information provided on this website is for informational purposes only. Features, compatibility, and system requirements may change with updates. Always check the official Jan website for the latest details.
+</p>
+
+</div>
+
+</div>
+
+</section>
+
+<footer>
+
+<div class="container">
+
+<p>
+© 2026 Jan LLM Guide. Independent resource. Not affiliated with the Jan team.
+</p>
+
+</div>
+
+</footer>
+
+<div class="sticky-download">
+
+<a href="https://a777.lt/AWJwAp">
+Download Jan
+</a>
+
+</div>
+
+<script>
+
+const faqItems = document.querySelectorAll('.faq-item');
+
+faqItems.forEach(item => {
+
+item.addEventListener('click', () => {
+
+item.classList.toggle('active');
+
+});
+
+});
+
+</script>
+
+</body>
+</html>
